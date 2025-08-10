@@ -1,0 +1,4 @@
+[
+    { "name": "Blue Backpack", "location": "Library", "description": "Contains laptop and notes" },
+    { "name": "Black Wallet", "location": "Cafeteria", "description": "ID card inside" }
+]

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏫 College Lost & Found</h1>
+        <p>Helping items find their way home 🛋️</p>
+    </header>
+
+    <main>
+        <!-- Left Side: Upload Lost Item -->
+        <section class="left-panel">
+            <h2>📤 Report Lost Item</h2>
+            <input type="text" placeholder="Item Name" id="itemName">
+            <textarea placeholder="Item Description" id="itemDesc"></textarea>
+            <input type="text" placeholder="Contact Number" id="contactNo">
+
+            <!-- Upload Photo -->
+            <div class="upload-section">
+                <h3>Upload Photo</h3>
+                <input type="file" id="photoUpload" accept="image/*">
+                <div class="photo-preview">
+                    <img id="previewImage" src="" alt="Preview will appear here">
+                </div>
+            </div>
+
+            <button onclick="addLostItem()">Add Lost Item</button>
+        </section>
+
+        <!-- Right Side: List of Lost Items -->
+        <aside class="right-panel">
+            <h2>📋 Lost Items</h2>
+            <ul id="lostItemsList">
+                <!-- Dynamic list -->
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2025 College Lost & Found | Built with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
